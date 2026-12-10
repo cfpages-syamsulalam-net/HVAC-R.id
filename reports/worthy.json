@@ -1,0 +1,354 @@
+{
+  "site": "https://hvac-r.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/berita/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/10/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/11/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/12/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/13/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/14/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/15/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/16/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/17/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/3/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/9/",
+      "score": 81
+    },
+    {
+      "url": "/category/blog/",
+      "score": 81
+    },
+    {
+      "url": "/category/clean-room/",
+      "score": 87
+    },
+    {
+      "url": "/category/clean-room/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/clean-room/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/clean-room/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/clean-room/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/hvac/",
+      "score": 87
+    },
+    {
+      "url": "/category/hvac/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/hvac/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/hvac/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/hvac/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/category/refrigeration-solutions/",
+      "score": 87
+    },
+    {
+      "url": "/category/refrigeration-solutions/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/refrigeration-solutions/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/refrigeration-solutions/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/refrigeration-solutions/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/category/ventilation-ducting/",
+      "score": 87
+    },
+    {
+      "url": "/category/ventilation-ducting/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/category/ventilation-ducting/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/ventilation-ducting/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/category/ventilation-ducting/page/5/",
+      "score": 87
+    },
+    {
+      "url": "/clean-room/construction/",
+      "score": 90
+    },
+    {
+      "url": "/clean-room/design-build/",
+      "score": 90
+    },
+    {
+      "url": "/clean-room/equipment/",
+      "score": 90
+    },
+    {
+      "url": "/clean-room/hvac/",
+      "score": 90
+    },
+    {
+      "url": "/clean-room/",
+      "score": 87
+    },
+    {
+      "url": "/clean-room/maintenance/",
+      "score": 87
+    },
+    {
+      "url": "/clean-room/validation/",
+      "score": 90
+    },
+    {
+      "url": "/cleaning/ac/",
+      "score": 90
+    },
+    {
+      "url": "/cleaning/air-handling-system/",
+      "score": 90
+    },
+    {
+      "url": "/cleaning/ducting-ventilation/",
+      "score": 87
+    },
+    {
+      "url": "/cleaning/heat-exchange-components/",
+      "score": 90
+    },
+    {
+      "url": "/cleaning/heat-rejection/",
+      "score": 90
+    },
+    {
+      "url": "/cleaning/",
+      "score": 90
+    },
+    {
+      "url": "/hvac/",
+      "score": 87
+    },
+    {
+      "url": "/hvac/instalasi-air-handling-ventilation/",
+      "score": 90
+    },
+    {
+      "url": "/hvac/instalasi-package-rooftop-hvac/",
+      "score": 90
+    },
+    {
+      "url": "/hvac/instalasi-precision-cooling/",
+      "score": 90
+    },
+    {
+      "url": "/hvac/instalasi-sistem-ac/",
+      "score": 90
+    },
+    {
+      "url": "/hvac/instalasi-sistem-chiller/",
+      "score": 87
+    },
+    {
+      "url": "/hvac/instalasi-sistem-vrf-vrv/",
+      "score": 90
+    },
+    {
+      "url": "/",
+      "score": 87
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 90
+    },
+    {
+      "url": "/maintenance/",
+      "score": 87
+    },
+    {
+      "url": "/refrigeration/cold-storage/abf/",
+      "score": 90
+    },
+    {
+      "url": "/refrigeration/cold-storage/anteroom/",
+      "score": 90
+    },
+    {
+      "url": "/refrigeration/cold-storage/chiller-room/",
+      "score": 87
+    },
+    {
+      "url": "/refrigeration/cold-storage/freezer/",
+      "score": 90
+    },
+    {
+      "url": "/refrigeration/cold-storage/",
+      "score": 90
+    },
+    {
+      "url": "/refrigeration/cold-storage/processing-room/",
+      "score": 87
+    },
+    {
+      "url": "/refrigeration/",
+      "score": 87
+    },
+    {
+      "url": "/refrigeration/industri/",
+      "score": 90
+    },
+    {
+      "url": "/refrigeration/komersial/",
+      "score": 87
+    },
+    {
+      "url": "/refrigeration/servis/",
+      "score": 90
+    },
+    {
+      "url": "/refrigeration/walk-in/",
+      "score": 90
+    },
+    {
+      "url": "/rental/",
+      "score": 90
+    },
+    {
+      "url": "/repair-retrofit/",
+      "score": 90
+    },
+    {
+      "url": "/service/ac/",
+      "score": 90
+    },
+    {
+      "url": "/service/air-handling-ventilation/",
+      "score": 90
+    },
+    {
+      "url": "/service/chiller/",
+      "score": 90
+    },
+    {
+      "url": "/service/hvac/",
+      "score": 90
+    },
+    {
+      "url": "/service/",
+      "score": 87
+    },
+    {
+      "url": "/service/precision-cooling/",
+      "score": 90
+    },
+    {
+      "url": "/service/refrigerant/",
+      "score": 90
+    },
+    {
+      "url": "/service/vrf-vrv/",
+      "score": 90
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 90
+    },
+    {
+      "url": "/ventilation-ducting/ducting/",
+      "score": 87
+    },
+    {
+      "url": "/ventilation-ducting/",
+      "score": 87
+    },
+    {
+      "url": "/ventilation-ducting/indoor-air-quality/",
+      "score": 87
+    },
+    {
+      "url": "/ventilation-ducting/ventilation/",
+      "score": 90
+    }
+  ]
+}
